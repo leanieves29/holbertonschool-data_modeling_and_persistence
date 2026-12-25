@@ -10,13 +10,13 @@ I also explored how to filter, sort, group, and summarize data using SQL queries
 
 The goal was to strengthen my understanding of CRUD operations and learn how to manage database records efficiently.
 
-## Project Information
+## Project
 
 - **Program:** Holberton School, Full-Stack Software Engineering
 - **Topic:** SQL CRUD Operations, Filtering, Sorting, Aggregation, and Grouping
 - **Tools Used:** SQLite 3
 
-## Project Files
+## Files
 
 | File | Description |
 |------|-------------|

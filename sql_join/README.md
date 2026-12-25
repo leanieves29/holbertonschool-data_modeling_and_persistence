@@ -8,13 +8,13 @@ Through these exercises, I practiced writing SQL queries to work with books, aut
 
 The goal was to strengthen my understanding of database relationships and learn how to combine, filter, and organize data using SQL.
 
-## Project Information
+## Project
 
 - **Program:** Holberton School, Full-Stack Software Engineering
 - **Topic:** SQL Joins, Relationships, Junction Tables, Subqueries, and Grouping
 - **Tools Used:** SQLite 3
 
-## Project Files
+## Files
 
 | File | Description |
 |------|-------------|
